@@ -9,3 +9,8 @@ while name != "exit":
 
 for person in userData:
     print(person[0], person[1])
+
+def count_users(userData):
+    print("Total users:", len(userData))
+
+count_users(userData)
